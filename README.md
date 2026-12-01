@@ -1,11 +1,14 @@
+# 2nd edition
+last update:
+02.54am-------02/12/2026
+
+[LINK](https://donquixote-doflaming.github.io/Bengaliliterature2)
+
+
 # বাংলা সাহিত্য — তিন যুগ ধরে
 
 A study website for **বাংলা সাহিত্য** (Bengali literature), built from the source
 file `বাংলা সাহিত্য.html.md`.
-
-2nd edition
-
-[LINK](https://donquixote-doflaming.github.io/Bengaliliterature2)
 
 The visual language is borrowed from a minimal, grid-driven creative portfolio:
 one screen, twelve columns, hairline rules, monospaced micro-labels, a single
